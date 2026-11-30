@@ -67,3 +67,9 @@ match_id,season,date,phase,round,home_id,away_id,home_name (source),away_name (s
 2026-27-R066,2026-27,2026-11-22,regular,Week 10,NIL,MAN,NİLÜFER BELEDİYESPOR EKER,MANİSA BÜYÜKŞEHİR BELEDİYE SPOR,3,0,25,21,25,22,25,19,,,,,75,62,NIL,3,0,Y,,https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur
 2026-27-R068,2026-27,2026-11-22,regular,Week 10,GS,ZER,GALATASARAY DAIKIN,ZEREN SPOR,3,1,26,24,25,20,20,25,25.0,14.0,,,96,83,GS,3,0,Y,,https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur
 2026-27-R069,2026-27,2026-11-22,regular,Week 10,THY,BJK,TÜRK HAVA YOLLARI,BEŞİKTAŞ,3,0,26,24,25,21,25,19,,,,,76,64,THY,3,0,Y,,https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur
+2026-27-R071,2026-27,2026-11-28,regular,Week 11,KUZ,VAK,KUZEYBORU,VAKIFBANK,0,3,25,27,13,25,14,25,,,,,52,77,VAK,0,3,Y,,https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur
+2026-27-R072,2026-27,2026-11-29,regular,Week 11,ZER,AFY,ZEREN SPOR,SİNNADA HOTELS AFYON BELEDİYE YÜNTAŞ,3,1,22,25,25,22,26,24,25.0,20.0,,,98,91,ZER,3,0,Y,,https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur
+2026-27-R073,2026-27,2026-11-29,regular,Week 11,ECZ,GS,ECZACIBAŞI PERON İSTANBUL,GALATASARAY DAIKIN,3,0,25,15,25,14,25,19,,,,,75,48,ECZ,3,0,Y,,https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur
+2026-27-R074,2026-27,2026-11-29,regular,Week 11,FEN,ILB,FENERBAHÇE MEDICANA,İLBANK,3,0,25,17,25,14,25,18,,,,,75,49,FEN,3,0,Y,,https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur
+2026-27-R075,2026-27,2026-11-29,regular,Week 11,BJK,NIL,BEŞİKTAŞ,NİLÜFER BELEDİYESPOR EKER,2,3,21,25,25,16,15,25,25.0,22.0,12.0,15.0,98,103,NIL,1,2,Y,,https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur
+2026-27-R076,2026-27,2026-11-29,regular,Week 11,GOZ,THY,GÖZTEPE YUPPO,TÜRK HAVA YOLLARI,0,3,12,25,23,25,25,27,,,,,60,77,THY,0,3,Y,,https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur

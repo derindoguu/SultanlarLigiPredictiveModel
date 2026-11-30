@@ -1,36 +1,36 @@
 window.DASHBOARD_DATA = {
   "season": "2026-27",
-  "lastMatch": "2026-11-22",
+  "lastMatch": "2026-11-29",
   "teams": [
     {
       "id": "VAK",
       "name": "VakıfBank",
       "fullName": "VAKIFBANK",
-      "elo": 1919.0
+      "elo": 1927.8
     },
     {
       "id": "FEN",
       "name": "Fenerbahçe",
       "fullName": "FENERBAHÇE MEDICANA",
-      "elo": 1915.5
+      "elo": 1919.3
     },
     {
       "id": "ECZ",
       "name": "Eczacıbaşı",
       "fullName": "ECZACIBAŞI PERON İSTANBUL",
-      "elo": 1803.8
-    },
-    {
-      "id": "GS",
-      "name": "Galatasaray",
-      "fullName": "GALATASARAY DAIKIN",
-      "elo": 1619.9
+      "elo": 1829.2
     },
     {
       "id": "THY",
       "name": "Türk Hava Yolları",
       "fullName": "TÜRK HAVA YOLLARI",
-      "elo": 1568.4
+      "elo": 1605.6
+    },
+    {
+      "id": "GS",
+      "name": "Galatasaray",
+      "fullName": "GALATASARAY DAIKIN",
+      "elo": 1594.5
     },
     {
       "id": "ARS",
@@ -42,43 +42,43 @@ window.DASHBOARD_DATA = {
       "id": "NIL",
       "name": "Nilüfer Belediyespor",
       "fullName": "NİLÜFER BELEDİYESPOR EKER",
-      "elo": 1484.9
+      "elo": 1488.6
     },
     {
       "id": "KUZ",
       "name": "Kuzeyboru",
       "fullName": "KUZEYBORU",
-      "elo": 1471.2
+      "elo": 1462.3
     },
     {
       "id": "ZER",
       "name": "Zeren Spor",
       "fullName": "ZEREN SPOR",
-      "elo": 1445.4
-    },
-    {
-      "id": "GOZ",
-      "name": "Göztepe",
-      "fullName": "GÖZTEPE YUPPO",
-      "elo": 1427.3
+      "elo": 1459.9
     },
     {
       "id": "BJK",
       "name": "Beşiktaş",
       "fullName": "BEŞİKTAŞ",
-      "elo": 1413.7
+      "elo": 1410.0
+    },
+    {
+      "id": "GOZ",
+      "name": "Göztepe",
+      "fullName": "GÖZTEPE YUPPO",
+      "elo": 1390.0
     },
     {
       "id": "ILB",
       "name": "İlbank",
       "fullName": "İLBANK",
-      "elo": 1363.6
+      "elo": 1359.7
     },
     {
       "id": "AFY",
       "name": "Afyon Belediye Yüntaş",
       "fullName": "SİNNADA HOTELS AFYON BELEDİYE YÜNTAŞ",
-      "elo": 1348.5
+      "elo": 1334.0
     },
     {
       "id": "MAN",
@@ -151,28 +151,23 @@ window.DASHBOARD_DATA = {
   "seed": 42,
   "cautionThreshold": 0.9,
   "record": {
-    "matches": 869,
-    "accuracy": 0.8032220943613348,
+    "matches": 875,
+    "accuracy": 0.8045714285714286,
     "firstSeason": "2022-23",
     "lastSeason": "2026-27",
     "high": {
-      "matches": 224,
-      "predicted": 0.9716518403666389,
-      "actual": 0.9508928571428571
+      "matches": 225,
+      "predicted": 0.9717711391475449,
+      "actual": 0.9511111111111111
     },
     "low": {
-      "matches": 193,
-      "predicted": 0.027776830643116646,
-      "actual": 0.08290155440414508
+      "matches": 194,
+      "predicted": 0.02770282459067679,
+      "actual": 0.08247422680412371
     }
   },
   "form": {
     "VAK": [
-      {
-        "won": true,
-        "score": "3-1",
-        "opponent": "Afyon Belediye Yüntaş"
-      },
       {
         "won": true,
         "score": "3-0",
@@ -192,14 +187,14 @@ window.DASHBOARD_DATA = {
         "won": true,
         "score": "3-2",
         "opponent": "İlbank"
+      },
+      {
+        "won": true,
+        "score": "3-0",
+        "opponent": "Kuzeyboru"
       }
     ],
     "FEN": [
-      {
-        "won": true,
-        "score": "3-1",
-        "opponent": "Eczacıbaşı"
-      },
       {
         "won": true,
         "score": "3-0",
@@ -219,14 +214,14 @@ window.DASHBOARD_DATA = {
         "won": true,
         "score": "3-0",
         "opponent": "Nilüfer Belediyespor"
-      }
-    ],
-    "ECZ": [
+      },
       {
         "won": true,
         "score": "3-0",
-        "opponent": "Manisa Büyükşehir Belediyespor"
-      },
+        "opponent": "İlbank"
+      }
+    ],
+    "ECZ": [
       {
         "won": true,
         "score": "3-0",
@@ -246,41 +241,14 @@ window.DASHBOARD_DATA = {
         "won": true,
         "score": "3-0",
         "opponent": "Kuzeyboru"
-      }
-    ],
-    "GS": [
-      {
-        "won": false,
-        "score": "0-3",
-        "opponent": "Fenerbahçe"
       },
       {
         "won": true,
         "score": "3-0",
-        "opponent": "Manisa Büyükşehir Belediyespor"
-      },
-      {
-        "won": true,
-        "score": "3-1",
-        "opponent": "Beşiktaş"
-      },
-      {
-        "won": true,
-        "score": "3-1",
-        "opponent": "Göztepe"
-      },
-      {
-        "won": true,
-        "score": "3-1",
-        "opponent": "Zeren Spor"
+        "opponent": "Galatasaray"
       }
     ],
     "THY": [
-      {
-        "won": true,
-        "score": "3-0",
-        "opponent": "İlbank"
-      },
       {
         "won": false,
         "score": "0-3",
@@ -300,6 +268,38 @@ window.DASHBOARD_DATA = {
         "won": true,
         "score": "3-0",
         "opponent": "Beşiktaş"
+      },
+      {
+        "won": true,
+        "score": "3-0",
+        "opponent": "Göztepe"
+      }
+    ],
+    "GS": [
+      {
+        "won": true,
+        "score": "3-0",
+        "opponent": "Manisa Büyükşehir Belediyespor"
+      },
+      {
+        "won": true,
+        "score": "3-1",
+        "opponent": "Beşiktaş"
+      },
+      {
+        "won": true,
+        "score": "3-1",
+        "opponent": "Göztepe"
+      },
+      {
+        "won": true,
+        "score": "3-1",
+        "opponent": "Zeren Spor"
+      },
+      {
+        "won": false,
+        "score": "0-3",
+        "opponent": "Eczacıbaşı"
       }
     ],
     "ARS": [
@@ -331,11 +331,6 @@ window.DASHBOARD_DATA = {
     ],
     "NIL": [
       {
-        "won": false,
-        "score": "2-3",
-        "opponent": "Aras Kargo"
-      },
-      {
         "won": true,
         "score": "3-0",
         "opponent": "İlbank"
@@ -354,14 +349,14 @@ window.DASHBOARD_DATA = {
         "won": true,
         "score": "3-0",
         "opponent": "Manisa Büyükşehir Belediyespor"
+      },
+      {
+        "won": true,
+        "score": "3-2",
+        "opponent": "Beşiktaş"
       }
     ],
     "KUZ": [
-      {
-        "won": false,
-        "score": "1-3",
-        "opponent": "Göztepe"
-      },
       {
         "won": true,
         "score": "3-2",
@@ -381,14 +376,14 @@ window.DASHBOARD_DATA = {
         "won": false,
         "score": "0-3",
         "opponent": "Eczacıbaşı"
+      },
+      {
+        "won": false,
+        "score": "0-3",
+        "opponent": "VakıfBank"
       }
     ],
     "ZER": [
-      {
-        "won": false,
-        "score": "2-3",
-        "opponent": "Beşiktaş"
-      },
       {
         "won": false,
         "score": "2-3",
@@ -408,41 +403,14 @@ window.DASHBOARD_DATA = {
         "won": false,
         "score": "1-3",
         "opponent": "Galatasaray"
-      }
-    ],
-    "GOZ": [
+      },
       {
         "won": true,
         "score": "3-1",
-        "opponent": "Kuzeyboru"
-      },
-      {
-        "won": true,
-        "score": "3-2",
-        "opponent": "Zeren Spor"
-      },
-      {
-        "won": false,
-        "score": "0-3",
-        "opponent": "Eczacıbaşı"
-      },
-      {
-        "won": false,
-        "score": "1-3",
-        "opponent": "Galatasaray"
-      },
-      {
-        "won": false,
-        "score": "0-3",
         "opponent": "Afyon Belediye Yüntaş"
       }
     ],
     "BJK": [
-      {
-        "won": true,
-        "score": "3-2",
-        "opponent": "Zeren Spor"
-      },
       {
         "won": false,
         "score": "0-3",
@@ -462,14 +430,41 @@ window.DASHBOARD_DATA = {
         "won": false,
         "score": "0-3",
         "opponent": "Türk Hava Yolları"
+      },
+      {
+        "won": false,
+        "score": "2-3",
+        "opponent": "Nilüfer Belediyespor"
       }
     ],
-    "ILB": [
+    "GOZ": [
+      {
+        "won": true,
+        "score": "3-2",
+        "opponent": "Zeren Spor"
+      },
+      {
+        "won": false,
+        "score": "0-3",
+        "opponent": "Eczacıbaşı"
+      },
+      {
+        "won": false,
+        "score": "1-3",
+        "opponent": "Galatasaray"
+      },
+      {
+        "won": false,
+        "score": "0-3",
+        "opponent": "Afyon Belediye Yüntaş"
+      },
       {
         "won": false,
         "score": "0-3",
         "opponent": "Türk Hava Yolları"
-      },
+      }
+    ],
+    "ILB": [
       {
         "won": false,
         "score": "0-3",
@@ -489,14 +484,14 @@ window.DASHBOARD_DATA = {
         "won": false,
         "score": "2-3",
         "opponent": "VakıfBank"
+      },
+      {
+        "won": false,
+        "score": "0-3",
+        "opponent": "Fenerbahçe"
       }
     ],
     "AFY": [
-      {
-        "won": false,
-        "score": "1-3",
-        "opponent": "VakıfBank"
-      },
       {
         "won": false,
         "score": "0-3",
@@ -516,6 +511,11 @@ window.DASHBOARD_DATA = {
         "won": true,
         "score": "3-0",
         "opponent": "Göztepe"
+      },
+      {
+        "won": false,
+        "score": "1-3",
+        "opponent": "Zeren Spor"
       }
     ],
     "MAN": [
@@ -586,6 +586,10 @@ window.DASHBOARD_DATA = {
     "AFY-VAK": {
       "AFY": 0,
       "VAK": 1
+    },
+    "AFY-ZER": {
+      "AFY": 0,
+      "ZER": 1
     },
     "ARS-BJK": {
       "ARS": 2,
@@ -661,7 +665,7 @@ window.DASHBOARD_DATA = {
     },
     "BJK-NIL": {
       "BJK": 1,
-      "NIL": 5
+      "NIL": 6
     },
     "BJK-THY": {
       "BJK": 3,
@@ -684,7 +688,7 @@ window.DASHBOARD_DATA = {
       "GOZ": 0
     },
     "ECZ-GS": {
-      "ECZ": 10,
+      "ECZ": 11,
       "GS": 2
     },
     "ECZ-ILB": {
@@ -724,7 +728,7 @@ window.DASHBOARD_DATA = {
       "GS": 1
     },
     "FEN-ILB": {
-      "FEN": 4,
+      "FEN": 5,
       "ILB": 0
     },
     "FEN-KUZ": {
@@ -773,7 +777,7 @@ window.DASHBOARD_DATA = {
     },
     "GOZ-THY": {
       "GOZ": 1,
-      "THY": 1
+      "THY": 2
     },
     "GOZ-VAK": {
       "GOZ": 0,
@@ -845,7 +849,7 @@ window.DASHBOARD_DATA = {
     },
     "KUZ-VAK": {
       "KUZ": 1,
-      "VAK": 9
+      "VAK": 10
     },
     "KUZ-ZER": {
       "KUZ": 2,
