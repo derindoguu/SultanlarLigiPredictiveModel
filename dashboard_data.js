@@ -1,7 +1,13 @@
 window.DASHBOARD_DATA = {
   "season": "2026-27",
-  "lastMatch": "2026-12-20",
+  "lastMatch": "2026-12-22",
   "teams": [
+    {
+      "id": "FEN",
+      "name": "Fenerbahçe",
+      "fullName": "FENERBAHÇE MEDICANA",
+      "elo": 1902.8
+    },
     {
       "id": "VAK",
       "name": "VakıfBank",
@@ -9,22 +15,16 @@ window.DASHBOARD_DATA = {
       "elo": 1892.7
     },
     {
-      "id": "FEN",
-      "name": "Fenerbahçe",
-      "fullName": "FENERBAHÇE MEDICANA",
-      "elo": 1889.7
-    },
-    {
       "id": "ECZ",
       "name": "Eczacıbaşı",
       "fullName": "ECZACIBAŞI PERON İSTANBUL",
-      "elo": 1752.0
+      "elo": 1750.3
     },
     {
       "id": "THY",
       "name": "Türk Hava Yolları",
       "fullName": "TÜRK HAVA YOLLARI",
-      "elo": 1695.5
+      "elo": 1697.1
     },
     {
       "id": "GS",
@@ -39,16 +39,16 @@ window.DASHBOARD_DATA = {
       "elo": 1546.4
     },
     {
-      "id": "ARS",
-      "name": "Aras Kargo",
-      "fullName": "ARAS KARGO",
-      "elo": 1516.0
-    },
-    {
       "id": "BJK",
       "name": "Beşiktaş",
       "fullName": "BEŞİKTAŞ",
       "elo": 1515.5
+    },
+    {
+      "id": "ARS",
+      "name": "Aras Kargo",
+      "fullName": "ARAS KARGO",
+      "elo": 1503.0
     },
     {
       "id": "GOZ",
@@ -151,22 +151,49 @@ window.DASHBOARD_DATA = {
   "seed": 42,
   "cautionThreshold": 0.9,
   "record": {
-    "matches": 893,
-    "accuracy": 0.8029115341545353,
+    "matches": 895,
+    "accuracy": 0.8033519553072626,
     "firstSeason": "2022-23",
     "lastSeason": "2026-27",
     "high": {
       "matches": 228,
-      "predicted": 0.9718259529933705,
+      "predicted": 0.9718259529933704,
       "actual": 0.9473684210526315
     },
     "low": {
-      "matches": 197,
-      "predicted": 0.027388044258500666,
-      "actual": 0.08121827411167512
+      "matches": 198,
+      "predicted": 0.027417620791129145,
+      "actual": 0.08080808080808081
     }
   },
   "form": {
+    "FEN": [
+      {
+        "won": true,
+        "score": "3-0",
+        "opponent": "İlbank"
+      },
+      {
+        "won": true,
+        "score": "3-0",
+        "opponent": "Göztepe"
+      },
+      {
+        "won": true,
+        "score": "3-1",
+        "opponent": "Kuzeyboru"
+      },
+      {
+        "won": true,
+        "score": "3-1",
+        "opponent": "Manisa Büyükşehir Belediyespor"
+      },
+      {
+        "won": true,
+        "score": "3-0",
+        "opponent": "Aras Kargo"
+      }
+    ],
     "VAK": [
       {
         "won": true,
@@ -194,39 +221,7 @@ window.DASHBOARD_DATA = {
         "opponent": "Beşiktaş"
       }
     ],
-    "FEN": [
-      {
-        "won": true,
-        "score": "3-0",
-        "opponent": "Nilüfer Belediyespor"
-      },
-      {
-        "won": true,
-        "score": "3-0",
-        "opponent": "İlbank"
-      },
-      {
-        "won": true,
-        "score": "3-0",
-        "opponent": "Göztepe"
-      },
-      {
-        "won": true,
-        "score": "3-1",
-        "opponent": "Kuzeyboru"
-      },
-      {
-        "won": true,
-        "score": "3-1",
-        "opponent": "Manisa Büyükşehir Belediyespor"
-      }
-    ],
     "ECZ": [
-      {
-        "won": true,
-        "score": "3-0",
-        "opponent": "Göztepe"
-      },
       {
         "won": true,
         "score": "3-1",
@@ -246,14 +241,14 @@ window.DASHBOARD_DATA = {
         "won": false,
         "score": "1-3",
         "opponent": "Nilüfer Belediyespor"
+      },
+      {
+        "won": true,
+        "score": "3-2",
+        "opponent": "Türk Hava Yolları"
       }
     ],
     "THY": [
-      {
-        "won": true,
-        "score": "3-1",
-        "opponent": "Manisa Büyükşehir Belediyespor"
-      },
       {
         "won": true,
         "score": "3-0",
@@ -273,6 +268,11 @@ window.DASHBOARD_DATA = {
         "won": true,
         "score": "3-0",
         "opponent": "Galatasaray"
+      },
+      {
+        "won": false,
+        "score": "2-3",
+        "opponent": "Eczacıbaşı"
       }
     ],
     "GS": [
@@ -329,33 +329,6 @@ window.DASHBOARD_DATA = {
         "opponent": "Eczacıbaşı"
       }
     ],
-    "ARS": [
-      {
-        "won": true,
-        "score": "3-0",
-        "opponent": "İlbank"
-      },
-      {
-        "won": false,
-        "score": "0-3",
-        "opponent": "VakıfBank"
-      },
-      {
-        "won": false,
-        "score": "1-3",
-        "opponent": "Beşiktaş"
-      },
-      {
-        "won": true,
-        "score": "3-2",
-        "opponent": "Göztepe"
-      },
-      {
-        "won": true,
-        "score": "3-0",
-        "opponent": "Zeren Spor"
-      }
-    ],
     "BJK": [
       {
         "won": false,
@@ -381,6 +354,33 @@ window.DASHBOARD_DATA = {
         "won": false,
         "score": "2-3",
         "opponent": "VakıfBank"
+      }
+    ],
+    "ARS": [
+      {
+        "won": false,
+        "score": "0-3",
+        "opponent": "VakıfBank"
+      },
+      {
+        "won": false,
+        "score": "1-3",
+        "opponent": "Beşiktaş"
+      },
+      {
+        "won": true,
+        "score": "3-2",
+        "opponent": "Göztepe"
+      },
+      {
+        "won": true,
+        "score": "3-0",
+        "opponent": "Zeren Spor"
+      },
+      {
+        "won": false,
+        "score": "0-3",
+        "opponent": "Fenerbahçe"
       }
     ],
     "GOZ": [
@@ -605,7 +605,7 @@ window.DASHBOARD_DATA = {
     },
     "ARS-FEN": {
       "ARS": 0,
-      "FEN": 4
+      "FEN": 5
     },
     "ARS-GOZ": {
       "ARS": 3,
@@ -712,7 +712,7 @@ window.DASHBOARD_DATA = {
       "NIL": 2
     },
     "ECZ-THY": {
-      "ECZ": 13,
+      "ECZ": 14,
       "THY": 1
     },
     "ECZ-VAK": {
